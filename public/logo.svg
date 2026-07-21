@@ -1,0 +1,13 @@
+<svg viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
+  <!-- Shoe Icon -->
+  <path d="M 20 35 Q 25 25 35 20 Q 50 15 65 18 Q 75 20 80 30 L 85 35 Q 80 40 60 42 Q 40 44 20 35 Z" fill="#d01c28" stroke="#d01c28" stroke-width="2"/>
+  
+  <!-- Sole -->
+  <path d="M 20 35 Q 40 44 60 42 Q 80 40 85 35" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Text Logo -->
+  <text x="100" y="38" font-family="Poppins, sans-serif" font-size="28" font-weight="700" fill="#d01c28">STRIDE</text>
+  
+  <!-- Tagline -->
+  <text x="100" y="50" font-family="Poppins, sans-serif" font-size="10" fill="#666" letter-spacing="2">PREMIUM SHOES</text>
+</svg>
